@@ -1,18 +1,24 @@
 ![AZWORX SCIENCE — chemistry repository header](https://raw.githubusercontent.com/AZWORXSCIENCE/.github/8484d5889581d0a60b0e62708364656e65051f30/branding/repositories/chemistry/header.svg)
 
-# chemistry
-Kimia
+# AZWORX Science — chemistry
 
-**Reserved · Fundamental Sciences** — Conceptual chemistry, properties and safe virtual models.
+Kimia · Fundamental Sciences
 
-This repository holds a place in the [organization registry](https://github.com/AZWORXSCIENCE/science/blob/main/registry/repositories.json). No implementation, dataset or reviewed release is available here.
+**Open Knowledge. Verifiable Science. Intelligent Research.**
 
-## Before activation
+Draft activation approved by founder, effective only after the required Core and central Science merges. No scientific content, verified release or dataset is available. Gemini research handoff is pending; ChatGPT does not begin Deep Research.
 
-1. Document the use case, prerequisites and scope under the [master blueprint](https://github.com/AZWORXSCIENCE/science/blob/main/MASTER_BLUEPRINT.md).
-2. Identify a reviewer, sources, reuse rights and reproducible checks under the [scientific standard](https://github.com/AZWORXSCIENCE/science/blob/main/standards/SCIENTIFIC_STANDARD.md).
-3. Record owner approval in the central decision log and update the registry before starting implementation.
+## Planned six concept packages
 
-See [contribution guidance](CONTRIBUTING.md) and [agent instructions](AGENTS.md).
+| Concept | Canonical proposed ID |
+|---|---|
+| Atomic structure | chemistry.fundamentals.atomic-structure |
+| Periodic table and trends | chemistry.fundamentals.periodic-trends |
+| Chemical bonding | chemistry.fundamentals.chemical-bonding |
+| Chemical formulas and symbolic equations | chemistry.fundamentals.formulas-equations |
+| Stoichiometry | chemistry.quantitative.stoichiometry |
+| Solution concentration | chemistry.quantitative.solution-concentration |
 
-[Governance V2.1](https://github.com/AZWORXSCIENCE/science/blob/main/decisions/0002-governance-v2.1.md) · [Multi-license policy](https://github.com/AZWORXSCIENCE/science/blob/main/LICENSING.md). Reserved status remains unchanged; no blanket license grant.
+See [central activation plan](https://github.com/AZWORXSCIENCE/science/blob/main/proposals/mission-07-chemistry.md) and [research handoff for Gemini](https://github.com/AZWORXSCIENCE/science/blob/main/proposals/mission-07-chemistry-research.md). See [Core compatibility PR #9](https://github.com/AZWORXSCIENCE/core/pull/9); pin its verified merged revision before integration. All future concept records start at L0 / NOASSERTION; only safe conceptual and virtual examples. No real-world procedures, hazardous experiments or releases.
+
+[Roadmap](ROADMAP.md) · [AGENTS](AGENTS.md) · [Contributing](CONTRIBUTING.md). Existing branding preserved.
