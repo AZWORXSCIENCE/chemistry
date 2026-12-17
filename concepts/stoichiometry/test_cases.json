@@ -1,0 +1,107 @@
+{
+  "concept_id": "chemistry.quantitative.stoichiometry",
+  "version": "0.1.0",
+  "execution_status": "unexecuted_in_repo_ci",
+  "notes": "Expected values were computed independently via exact Decimal arithmetic using BIPM 2019 exact N_A = 6.02214076e23 mol^-1. Prototype code was verified in a research sandbox; repository CI execution has not been performed.",
+  "tolerances": {
+    "moles_and_mass_abs": 1e-12,
+    "particle_count_rel": 1e-12,
+    "justification": "Particle counts scale as ~1e24 where binary64 ULP is ~1e8; relative tolerance 1e-12 checks 12 significant digits accurately while accommodating IEEE 754 representation."
+  },
+  "cases": [
+    {
+      "id": "st-norm-01",
+      "category": "normal",
+      "function": "particle_mole_mass_convert",
+      "inputs": { "molar_mass_g_per_mol": 50.0, "mass_g": 125.0 },
+      "independent_analytical_calculation": "n = 125/50 = 2.5 mol; m_kg = 0.125 kg; N = 2.5 * 6.02214076e23 = 1.50553519e24",
+      "expected": {
+        "molar_mass_g_per_mol": 50.0,
+        "amount_mol": 2.5,
+        "mass_g": 125.0,
+        "mass_kg": 0.125,
+        "particle_count": 1.50553519e24
+      }
+    },
+    {
+      "id": "st-norm-02",
+      "category": "normal",
+      "function": "abstract_stoichiometric_model",
+      "inputs": {
+        "reactant_stoich": { "A": 2, "B": 3 },
+        "product_stoich": { "C": 1, "D": 2 },
+        "initial_moles_mol": { "A": 5.0, "B": 6.0 },
+        "molar_masses_g_per_mol": { "A": 20.0, "B": 30.0, "C": 50.0, "D": 40.0 }
+      },
+      "independent_analytical_calculation": "xi_max = min(5/2, 6/3) = 2.0 mol (B limiting); final A=1, B=0, C=2, D=4 mol; mass=280 g conserved",
+      "expected": {
+        "max_extent_mol": 2.0,
+        "limiting_species": ["B"],
+        "final_moles_mol": { "A": 1.0, "B": 0.0, "C": 2.0, "D": 4.0 },
+        "initial_total_mass_g": 280.0,
+        "final_total_mass_g": 280.0,
+        "mass_conservation_residual_g": 0.0
+      }
+    },
+    {
+      "id": "st-bound-01",
+      "category": "boundary",
+      "function": "particle_mole_mass_convert",
+      "inputs": { "molar_mass_g_per_mol": 50.0, "amount_mol": 0.0 },
+      "independent_analytical_calculation": "Zero-substance limit: n=0, m=0 g, N=0",
+      "expected": {
+        "molar_mass_g_per_mol": 50.0,
+        "amount_mol": 0.0,
+        "mass_g": 0.0,
+        "mass_kg": 0.0,
+        "particle_count": 0.0
+      }
+    },
+    {
+      "id": "st-bound-02",
+      "category": "boundary",
+      "function": "abstract_stoichiometric_model",
+      "inputs": {
+        "reactant_stoich": { "A": 2, "B": 3 },
+        "product_stoich": { "C": 1, "D": 2 },
+        "initial_moles_mol": { "A": 4.0, "B": 6.0 },
+        "molar_masses_g_per_mol": { "A": 20.0, "B": 30.0, "C": 50.0, "D": 40.0 }
+      },
+      "independent_analytical_calculation": "Exact stoichiometric ratio: 4/2 = 6/3 = 2.0 mol -> both A and B simultaneously limiting, mass=260 g",
+      "expected": {
+        "max_extent_mol": 2.0,
+        "limiting_species": ["A", "B"],
+        "final_moles_mol": { "A": 0.0, "B": 0.0, "C": 2.0, "D": 4.0 },
+        "initial_total_mass_g": 260.0,
+        "final_total_mass_g": 260.0,
+        "mass_conservation_residual_g": 0.0
+      }
+    },
+    {
+      "id": "st-inv-01",
+      "category": "invalid",
+      "function": "particle_mole_mass_convert",
+      "inputs": { "molar_mass_g_per_mol": 50.0, "mass_g": 10.0, "amount_mol": 0.2 },
+      "expected_exception": "ValueError"
+    },
+    {
+      "id": "st-inv-02",
+      "category": "invalid",
+      "function": "particle_mole_mass_convert",
+      "inputs": { "molar_mass_g_per_mol": 50.0, "mass_g": -1.0 },
+      "expected_exception": "ValueError"
+    },
+    {
+      "id": "st-inv-03",
+      "category": "invalid",
+      "function": "abstract_stoichiometric_model",
+      "inputs": {
+        "reactant_stoich": { "A": 1 },
+        "product_stoich": { "B": 1 },
+        "initial_moles_mol": { "A": 1.0 },
+        "molar_masses_g_per_mol": { "A": 10.0, "B": 20.0 }
+      },
+      "expected_exception": "ValueError"
+    }
+  ]
+}

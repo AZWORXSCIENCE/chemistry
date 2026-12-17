@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.1.0",
+  "id": "chemistry.fundamentals.formulas-equations",
+  "title": "Chemical Formulas and Symbolic Equations",
+  "domain": "chemistry",
+  "level": "beginner",
+  "version": "0.1.0",
+  "language": "en",
+  "license": "NOASSERTION",
+  "prerequisites": [
+    "chemistry.fundamentals.atomic-structure",
+    "chemistry.fundamentals.chemical-bonding"
+  ],
+  "learning_objectives": [
+    "Interpret IUPAC chemical formula notation, distinguishing empirical, molecular, and structural formulas as well as subscripts, parentheses, and stoichiometric coefficients.",
+    "Derive empirical formulas from elemental mass fractions and determine molecular formulas from empirical molar mass and molecular molar mass.",
+    "Apply conservation of atoms and conservation of mass in classical chemical transformations and explain their physical scope limits.",
+    "Formulate symbolic chemical equation balancing as a homogeneous linear system over the rational numbers and extract minimal coprime positive integer coefficients.",
+    "Identify and correct common conceptual misconceptions regarding subscripts versus coefficients, mass conservation, and multi-reaction underdetermined equations."
+  ],
+  "assumptions": [
+    "Transformations are restricted to classical, non-nuclear, non-relativistic chemical regimes in which the number of atoms of each element is strictly conserved and relativistic mass-energy defect (Delta E / c^2) is negligible.",
+    "Chemical species are represented by stoichiometric, fixed-composition formulas (excluding non-stoichiometric berthollide solids).",
+    "A uniquely balanceable symbolic chemical equation corresponds to an elemental composition matrix whose null space has dimension exactly equal to 1 and contains a strictly positive vector."
+  ],
+  "equations": [
+    {
+      "latex": "k = \\frac{M_{\\mathrm{molecular}}}{M_{\\mathrm{empirical}}}, \\quad k \\in \\mathbb{Z}_{>0}",
+      "symbols": [
+        {
+          "symbol": "k",
+          "meaning": "positive integer multiplier relating empirical and molecular formulas",
+          "unit": "1"
+        },
+        {
+          "symbol": "M_{\\mathrm{molecular}}",
+          "meaning": "molar mass of the molecular formula",
+          "unit": "g mol^-1"
+        },
+        {
+          "symbol": "M_{\\mathrm{empirical}}",
+          "meaning": "molar mass of the empirical formula unit",
+          "unit": "g mol^-1"
+        }
+      ]
+    },
+    {
+      "latex": "\\sum_{j=1}^{R} c_j\\, a_{ij} = \\sum_{l=1}^{P} d_l\\, b_{il} \\quad \\forall i \\in \\{1, \\dots, E\\}",
+      "symbols": [
+        {
+          "symbol": "c_j",
+          "meaning": "positive stoichiometric coefficient of reactant species j",
+          "unit": "1"
+        },
+        {
+          "symbol": "a_{ij}",
+          "meaning": "subscript count of element i in reactant species j",
+          "unit": "1"
+        },
+        {
+          "symbol": "d_l",
+          "meaning": "positive stoichiometric coefficient of product species l",
+          "unit": "1"
+        },
+        {
+          "symbol": "b_{il}",
+          "meaning": "subscript count of element i in product species l",
+          "unit": "1"
+        }
+      ]
+    },
+    {
+      "latex": "\\mathbf{A}\\,\\mathbf{x} = \\mathbf{0}",
+      "symbols": [
+        {
+          "symbol": "\\mathbf{A}",
+          "meaning": "elemental composition matrix (positive entries for reactants, negative for products)",
+          "unit": "1"
+        },
+        {
+          "symbol": "\\mathbf{x}",
+          "meaning": "column vector of stoichiometric coefficients for all species",
+          "unit": "1"
+        },
+        {
+          "symbol": "\\mathbf{0}",
+          "meaning": "zero vector enforcing element-by-element atom conservation",
+          "unit": "1"
+        }
+      ]
+    },
+    {
+      "latex": "\\sum_{j=1}^{R} c_j M_j = \\sum_{l=1}^{P} d_l M_l",
+      "symbols": [
+        {
+          "symbol": "c_j",
+          "meaning": "stoichiometric coefficient of reactant j",
+          "unit": "1"
+        },
+        {
+          "symbol": "M_j",
+          "meaning": "molar mass of reactant j",
+          "unit": "g mol^-1"
+        },
+        {
+          "symbol": "d_l",
+          "meaning": "stoichiometric coefficient of product l",
+          "unit": "1"
+        },
+        {
+          "symbol": "M_l",
+          "meaning": "molar mass of product l",
+          "unit": "g mol^-1"
+        }
+      ]
+    }
+  ],
+  "references": [
+    "connelly_redbook_2005",
+    "iupac_goldbook_2025",
+    "brett_greenbook_2023",
+    "thorne_2010",
+    "openstax_chem2e_2019"
+  ],
+  "validation": {
+    "level": "L0",
+    "limitations": [
+      "Preliminary L0 scientific research draft; independent human scientific review is deferred.",
+      "Formal rights and licensing audit is deferred; license remains NOASSERTION.",
+      "Validated locally with Python jsonschema Draft202012Validator against verbatim candidate Core Schema 1.1.0; repository-level AZWORXSCIENCE/core validator.py CI execution has not been performed.",
+      "The rational null-space balancer in examples.py handles neutral symbolic compositions and does not include explicit electric charge rows for ionic half-reactions or non-stoichiometric phases."
+    ]
+  },
+  "evidence": [
+    "evidence.md"
+  ]
+}

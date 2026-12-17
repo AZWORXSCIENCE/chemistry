@@ -1,0 +1,112 @@
+{
+  "concept_id": "chemistry.fundamentals.chemical-bonding",
+  "version": "0.1.0",
+  "execution_status": "unexecuted_in_repo_ci",
+  "notes": "Expected values were derived independently via 50-digit Decimal arithmetic and exact trigonometric geometry. Prototype logic was verified in a research sandbox; repository CI execution has not been performed.",
+  "tolerances": {
+    "delta_chi_abs": 1e-12,
+    "ionic_fraction_abs": 1e-12,
+    "dipole_rel": 1e-12,
+    "angle_deg_abs": 1e-10,
+    "justification": "Floating-point subtraction (3.0 - 2.1 = 0.8999999999999999) and exp() introduce errors near 2.2e-16; relative/absolute 1e-12 bounds IEEE 754 binary64 noise safely."
+  },
+  "cases": [
+    {
+      "id": "cb-norm-01",
+      "category": "normal",
+      "function": "formal_charge",
+      "inputs": { "valence_electrons": 5, "nonbonding_electrons": 0, "bonding_electrons": 8 },
+      "independent_analytical_calculation": "5 - 0 - (8/2) = +1",
+      "expected": 1
+    },
+    {
+      "id": "cb-norm-02",
+      "category": "normal",
+      "function": "formal_charge",
+      "inputs": { "valence_electrons": 6, "nonbonding_electrons": 6, "bonding_electrons": 2 },
+      "independent_analytical_calculation": "6 - 6 - (2/2) = -1",
+      "expected": -1
+    },
+    {
+      "id": "cb-norm-03",
+      "category": "normal",
+      "function": "bond_polarity_and_dipole",
+      "inputs": { "chi_a": 2.1, "chi_b": 3.0, "partial_charge_e": 0.2, "bond_length_pm": 125.0 },
+      "independent_analytical_calculation": "delta_chi=0.9; f_ionic=1-exp(-0.2025)=0.183313517401889; mu=(0.2*1.602176634e-19)*(125e-12)=4.005441585e-30 C m = 1.200801178142566 D",
+      "expected": {
+        "delta_chi": 0.9,
+        "pauling_fractional_ionic_character": 0.18331351740188917,
+        "heuristic_bond_class": "polar_covalent",
+        "dipole_moment_c_m": 4.005441585e-30,
+        "dipole_moment_debye": 1.2008011781425663
+      }
+    },
+    {
+      "id": "cb-norm-04",
+      "category": "normal",
+      "function": "vsepr_geometry",
+      "inputs": { "bonding_domains": 4, "lone_pairs": 0 },
+      "independent_analytical_calculation": "SN=4, AX4 tetrahedral, ideal angle arccos(-1/3) = 109.47122063449069 deg",
+      "expected": {
+        "axe": "AX4",
+        "electron_geometry": "tetrahedral",
+        "molecular_geometry": "tetrahedral",
+        "ideal_angles_deg": [109.47122063449069],
+        "steric_number": 4,
+        "bonding_domains": 4,
+        "lone_pairs": 0
+      }
+    },
+    {
+      "id": "cb-norm-05",
+      "category": "normal",
+      "function": "vsepr_geometry",
+      "inputs": { "bonding_domains": 4, "lone_pairs": 2 },
+      "independent_analytical_calculation": "SN=6, AX4E2 octahedral electron geometry, trans lone pairs -> square planar (90 deg)",
+      "expected": {
+        "axe": "AX4E2",
+        "electron_geometry": "octahedral",
+        "molecular_geometry": "square_planar",
+        "ideal_angles_deg": [90.0],
+        "steric_number": 6,
+        "bonding_domains": 4,
+        "lone_pairs": 2
+      }
+    },
+    {
+      "id": "cb-bound-01",
+      "category": "boundary",
+      "function": "bond_polarity_and_dipole",
+      "inputs": { "chi_a": 2.5, "chi_b": 2.5, "partial_charge_e": 0.0, "bond_length_pm": 150.0 },
+      "independent_analytical_calculation": "Homonuclear nonpolar limit: delta_chi=0, f_ionic=0, mu=0",
+      "expected": {
+        "delta_chi": 0.0,
+        "pauling_fractional_ionic_character": 0.0,
+        "heuristic_bond_class": "predominantly_nonpolar_covalent",
+        "dipole_moment_c_m": 0.0,
+        "dipole_moment_debye": 0.0
+      }
+    },
+    {
+      "id": "cb-inv-01",
+      "category": "invalid",
+      "function": "formal_charge",
+      "inputs": { "valence_electrons": 5, "nonbonding_electrons": 2, "bonding_electrons": 3 },
+      "expected_exception": "ValueError"
+    },
+    {
+      "id": "cb-inv-02",
+      "category": "invalid",
+      "function": "bond_polarity_and_dipole",
+      "inputs": { "chi_a": 0.1, "chi_b": 3.0 },
+      "expected_exception": "ValueError"
+    },
+    {
+      "id": "cb-inv-03",
+      "category": "invalid",
+      "function": "vsepr_geometry",
+      "inputs": { "bonding_domains": 1, "lone_pairs": 0 },
+      "expected_exception": "ValueError"
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "schema_version": "1.1.0",
+  "id": "chemistry.fundamentals.chemical-bonding",
+  "title": "Chemical Bonding",
+  "domain": "chemistry",
+  "level": "beginner",
+  "version": "0.1.0",
+  "language": "en",
+  "license": "NOASSERTION",
+  "prerequisites": [
+    "chemistry.fundamentals.atomic-structure",
+    "chemistry.fundamentals.periodic-trends"
+  ],
+  "learning_objectives": [
+    "Contrast ionic, covalent, and metallic bonding as limiting regimes along a continuous electronic-structure spectrum.",
+    "Construct Lewis structures, compute formal charges, represent resonance hybrids, and identify standard octet-rule exceptions.",
+    "Quantify bond polarity using electronegativity differences and electric dipole moments, and determine overall molecular polarity from vector geometry.",
+    "Predict electron-domain and molecular geometries for main-group AX_mE_n species using introductory VSEPR theory.",
+    "Classify intermolecular forces (London dispersion, dipole-dipole, hydrogen bonding, and ion-dipole interactions) and explain the limitations of simplified localized bonding models."
+  ],
+  "assumptions": [
+    "Chemical bonds exist on a continuum of electron sharing and electrostatic interaction; discrete ionic/covalent thresholds are pedagogical heuristics rather than sharp physical boundaries.",
+    "Lewis structures represent localized two-center two-electron valence pairings and cannot by themselves capture delocalized molecular orbitals, paramagnetism, or metallic band structure.",
+    "Introductory VSEPR assumes a spherical atomic core around a main-group central atom and models valence electron-pair domains via steric/Pauli repulsion without transition-metal d-orbital ligand-field effects.",
+    "Point-charge electric dipole moments approximate continuous molecular charge distributions as two separated effective partial charges."
+  ],
+  "equations": [
+    {
+      "latex": "q_f = V - N_{\\mathrm{nb}} - \\frac{1}{2} N_{\\mathrm{b}}",
+      "symbols": [
+        {
+          "symbol": "q_f",
+          "meaning": "formal charge assigned to an atom in a Lewis structure",
+          "unit": "1"
+        },
+        {
+          "symbol": "V",
+          "meaning": "number of valence electrons in the isolated neutral atom",
+          "unit": "1"
+        },
+        {
+          "symbol": "N_{\\mathrm{nb}}",
+          "meaning": "number of nonbonding (lone-pair) electrons on the atom",
+          "unit": "1"
+        },
+        {
+          "symbol": "N_{\\mathrm{b}}",
+          "meaning": "number of bonding electrons shared with adjacent atoms",
+          "unit": "1"
+        }
+      ]
+    },
+    {
+      "latex": "\\Delta \\chi = |\\chi_A - \\chi_B|",
+      "symbols": [
+        {
+          "symbol": "\\Delta \\chi",
+          "meaning": "electronegativity difference between bonded atoms A and B",
+          "unit": "1"
+        },
+        {
+          "symbol": "\\chi_A",
+          "meaning": "Pauling electronegativity of atom A",
+          "unit": "1"
+        },
+        {
+          "symbol": "\\chi_B",
+          "meaning": "Pauling electronegativity of atom B",
+          "unit": "1"
+        }
+      ]
+    },
+    {
+      "latex": "f_{\\mathrm{ionic}} = 1 - \\exp\\!\\left(-\\frac{1}{4}(\\Delta \\chi)^2\\right)",
+      "symbols": [
+        {
+          "symbol": "f_{\\mathrm{ionic}}",
+          "meaning": "Pauling empirical fractional ionic character of a single bond",
+          "unit": "1"
+        },
+        {
+          "symbol": "\\Delta \\chi",
+          "meaning": "Pauling electronegativity difference",
+          "unit": "1"
+        }
+      ]
+    },
+    {
+      "latex": "\\mu = q\\,r",
+      "symbols": [
+        {
+          "symbol": "\\mu",
+          "meaning": "magnitude of electric dipole moment for a two-charge model",
+          "unit": "C m"
+        },
+        {
+          "symbol": "q",
+          "meaning": "magnitude of separated partial electric charge",
+          "unit": "C"
+        },
+        {
+          "symbol": "r",
+          "meaning": "internuclear separation distance (bond length)",
+          "unit": "m"
+        }
+      ]
+    }
+  ],
+  "references": [
+    "lewis_1916",
+    "pauling_1932",
+    "gillespie_nyholm_1957",
+    "gillespie_2008",
+    "arunan_iupac_2011",
+    "zhao_frenking_2019",
+    "iupac_goldbook_2025",
+    "mohr_codata_2025",
+    "openstax_chem2e_2019"
+  ],
+  "validation": {
+    "level": "L0",
+    "limitations": [
+      "Preliminary L0 scientific research draft; independent human scientific review is deferred.",
+      "Formal rights and licensing audit is deferred; license remains NOASSERTION.",
+      "Validated locally with Python jsonschema Draft202012Validator against verbatim candidate Core Schema 1.1.0; repository-level AZWORXSCIENCE/core validator.py CI execution has not been performed.",
+      "VSEPR geometry classification in examples.py covers introductory main-group AX_mE_n cases (steric numbers 2 to 6) and excludes transition-metal coordination complexes and stereochemically inactive lone-pair exceptions."
+    ]
+  },
+  "evidence": [
+    "evidence.md"
+  ]
+}

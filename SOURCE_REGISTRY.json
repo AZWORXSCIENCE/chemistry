@@ -1,0 +1,348 @@
+{
+  "mission": "AZWORXSCIENCE Mission 07 — Chemistry Deep Research",
+  "date_compiled": "2026-12-17",
+  "governance_status": "L0 preliminary research; formal rights/licensing audit deferred (NOASSERTION)",
+  "total_sources": 34,
+  "sources": [
+    {
+      "key": "allen_1989",
+      "author_or_institution": "Leland C. Allen",
+      "title": "Electronegativity Is the Average One-Electron Energy of the Valence-Shell Electrons in Ground-State Free Atoms",
+      "publication_date_or_version": "1989 (Vol. 111, No. 25)",
+      "doi_or_url": "https://doi.org/10.1021/ja00207a003",
+      "relevant_locator": "J. Am. Chem. Soc. 111(25), pp. 9003-9014, Sec. I",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Spectroscopic electronegativity definition as valence-weighted average one-electron ionization energy."
+    },
+    {
+      "key": "andersen_1999",
+      "author_or_institution": "T. Andersen, H. K. Haugen, H. Hotop",
+      "title": "Binding Energies in Atomic Negative Ions: III",
+      "publication_date_or_version": "1999 (Vol. 28, No. 6)",
+      "doi_or_url": "https://doi.org/10.1063/1.556047",
+      "relevant_locator": "J. Phys. Chem. Ref. Data 28(6), pp. 1511-1533 (NIST reprint index 1511-1543)",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Evaluated atomic electron affinities, halogen F vs Cl reversal, and unbound negative-ion states."
+    },
+    {
+      "key": "arunan_iupac_2011",
+      "author_or_institution": "Elangannan Arunan, Gautam R. Desiraju, Roger A. Klein, et al. (IUPAC Task Group)",
+      "title": "Definition of the hydrogen bond (IUPAC Recommendations 2011)",
+      "publication_date_or_version": "2011 (Vol. 83, No. 8)",
+      "doi_or_url": "https://doi.org/10.1351/PAC-REC-10-01-02",
+      "relevant_locator": "Pure Appl. Chem. 83(8), pp. 1637-1641, Sec. 2",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Modern evidence-based IUPAC definition and directional/electrostatic/charge-transfer criteria for hydrogen bonding."
+    },
+    {
+      "key": "bipm_mole_mep_2025",
+      "author_or_institution": "CCQM / CIPM / Bureau International des Poids et Mesures (BIPM)",
+      "title": "Mise en pratique for the definition of the mole in the SI",
+      "publication_date_or_version": "Version 2, May 2025 (SI Brochure 9th Ed. Appendix 2)",
+      "doi_or_url": "https://www.bipm.org/documents/20126/41489679/SI-App2-mole.pdf/be4dea74-a526-e49b-f497-11b393665401",
+      "relevant_locator": "Sections 2 and 4, pp. 1-7",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Exact definition of the mole, n = N/N_A, and post-2019 experimental M_u = N_A * m_u relationship."
+    },
+    {
+      "key": "bipm_si_brochure_2019",
+      "author_or_institution": "Bureau International des Poids et Mesures (BIPM)",
+      "title": "The International System of Units (SI), 9th edition",
+      "publication_date_or_version": "9th Edition (2019)",
+      "doi_or_url": "https://www.bipm.org/en/measurement-units/si-defining-constants",
+      "relevant_locator": "Section 2.2 (Defining Constants of the SI)",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Exact fixed numerical values of N_A, e, h, c, and coherent SI base and derived unit conventions."
+    },
+    {
+      "key": "bohr_1913",
+      "author_or_institution": "Niels Bohr",
+      "title": "I. On the constitution of atoms and molecules",
+      "publication_date_or_version": "1913 (Series 6, Vol. 26, No. 151)",
+      "doi_or_url": "https://doi.org/10.1080/14786441308634955",
+      "relevant_locator": "Phil. Mag. 26(151), pp. 1-25",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Semi-classical hydrogenic quantization E_n = -Z^2 R_inf h c / n^2 and historical model limitations."
+    },
+    {
+      "key": "brett_greenbook_2023",
+      "author_or_institution": "C. M. A. Brett, J. G. Frey, R. Hinde, Y. Kuroda, R. Marquardt, F. Pavese, M. Quack, J. Stohner, A. J. Thor (IUPAC)",
+      "title": "Quantities, Units and Symbols in Physical Chemistry (Green Book), 4th Edition, Abridged Version",
+      "publication_date_or_version": "4th Edition Abridged (2023), ISBN 978-1-83916-150-6",
+      "doi_or_url": "https://www.ir.ethz.ch/GreenBook/GBAV_as_appeared_2023_2024.pdf",
+      "relevant_locator": "Quantity definitions for A_r, M_B, M_u, c_B, w_B, x_B and quantity calculus",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Authoritative IUPAC symbols, equations, and coherent SI units for stoichiometry and solution concentration."
+    },
+    {
+      "key": "ciaaw_table_2024",
+      "author_or_institution": "IUPAC Commission on Isotopic Abundances and Atomic Weights (CIAAW)",
+      "title": "Standard Atomic Weights 2024",
+      "publication_date_or_version": "2024 Table (including 2024 revisions for Gd, Lu, Zr)",
+      "doi_or_url": "https://www.ciaaw.org/atomic-weights.htm",
+      "relevant_locator": "Definitive Table of Standard Atomic Weights 2024 and interval notes",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Current CIAAW standard atomic weights and interval [a, b] convention for terrestrial isotopic variation."
+    },
+    {
+      "key": "clementi_raimondi_1963",
+      "author_or_institution": "E. Clementi and D. L. Raimondi",
+      "title": "Atomic Screening Constants from SCF Functions",
+      "publication_date_or_version": "1963 (Vol. 38, No. 11)",
+      "doi_or_url": "https://doi.org/10.1063/1.1733573",
+      "relevant_locator": "J. Chem. Phys. 38(11), pp. 2686-2689",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Hartree-Fock SCF validation and refinement of Slater screening constants for Z = 2 to 36."
+    },
+    {
+      "key": "cohen_greenbook_2007",
+      "author_or_institution": "E. R. Cohen, T. Cvitas, J. G. Frey, et al. (IUPAC)",
+      "title": "Quantities, Units and Symbols in Physical Chemistry (Green Book), 3rd Edition",
+      "publication_date_or_version": "3rd Edition (2007, 2nd printing 2008), ISBN 978-0-85404-433-7",
+      "doi_or_url": "https://iupac.qmul.ac.uk/bibliog/GreenBook3rd2pt2008.pdf",
+      "relevant_locator": "Section 1.1 (Quantity Calculus) and Section 2.10 (General Chemistry), pp. 3-5, 91, 114",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Quantity calculus algebraic rules and standard chemical composition terminology."
+    },
+    {
+      "key": "connelly_redbook_2005",
+      "author_or_institution": "N. G. Connelly, T. Damhus, R. M. Hartshorn, A. T. Hutton (IUPAC)",
+      "title": "Nomenclature of Inorganic Chemistry: IUPAC Recommendations 2005 (Red Book)",
+      "publication_date_or_version": "2005, ISBN 978-0-85404-438-2",
+      "doi_or_url": "https://iupac.qmul.ac.uk/bibliog/RedBook2005.pdf",
+      "relevant_locator": "Chapter IR-4 (Formulae): Sec. IR-4.2, IR-4.2.3, IR-4.3, IR-4.4",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Official IUPAC rules for empirical, molecular, and structural formulas, enclosing marks, charges, and element ordering."
+    },
+    {
+      "key": "cordero_2008",
+      "author_or_institution": "Beatriz Cordero, Veronica Gomez, Ana E. Platero-Prats, et al.",
+      "title": "Covalent radii revisited",
+      "publication_date_or_version": "2008 (Issue 21)",
+      "doi_or_url": "https://doi.org/10.1039/b801115j",
+      "relevant_locator": "Dalton Trans. (21), pp. 2832-2838",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Crystallographic covalent atomic radii periodic trends, transition-metal and lanthanide contractions."
+    },
+    {
+      "key": "fluck_1988",
+      "author_or_institution": "E. Fluck (IUPAC)",
+      "title": "New notations in the periodic table",
+      "publication_date_or_version": "1988 (Vol. 60, No. 3)",
+      "doi_or_url": "https://doi.org/10.1351/pac198860030431",
+      "relevant_locator": "Pure Appl. Chem. 60(3), pp. 431-436",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Standardized IUPAC 1-18 Arabic numeral group numbering for the periodic table."
+    },
+    {
+      "key": "gillespie_2008",
+      "author_or_institution": "Ronald J. Gillespie",
+      "title": "Fifty years of the VSEPR model",
+      "publication_date_or_version": "2008 (Vol. 252, Issues 12-14)",
+      "doi_or_url": "https://doi.org/10.1016/j.ccr.2007.07.007",
+      "relevant_locator": "Coord. Chem. Rev. 252(12-14), pp. 1315-1327",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Modern electron-domain formulation, repulsion hierarchy, and explicit spherical-core limitations of VSEPR."
+    },
+    {
+      "key": "gillespie_nyholm_1957",
+      "author_or_institution": "R. J. Gillespie and R. S. Nyholm",
+      "title": "Inorganic Stereochemistry",
+      "publication_date_or_version": "1957 (Vol. 11)",
+      "doi_or_url": "https://doi.org/10.1039/QR9571100339",
+      "relevant_locator": "Q. Rev. Chem. Soc. 11, p. 339",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Original systematic formulation of valence-shell electron-pair repulsion molecular geometries."
+    },
+    {
+      "key": "iupac_goldbook_2025",
+      "author_or_institution": "International Union of Pure and Applied Chemistry (IUPAC)",
+      "title": "IUPAC Compendium of Chemical Terminology (the Gold Book), 5th Edition",
+      "publication_date_or_version": "Online version 5.0.0 (2025)",
+      "doi_or_url": "https://doi.org/10.1351/goldbook",
+      "relevant_locator": "Terms A00295, A00296, A00297, A00496, A00499, A00543, C01384, E01977, E01990, E02063, E02283, H02899, I03158, I03199, I03331, L03513, M03722, M03726, M03970, M03987, N04257, R05258, S05746, S06026, V06597",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Canonical chemical terminology definitions across all six Mission 07 concepts."
+    },
+    {
+      "key": "iupac_ptable_2022",
+      "author_or_institution": "International Union of Pure and Applied Chemistry (IUPAC)",
+      "title": "IUPAC Periodic Table of the Elements",
+      "publication_date_or_version": "Version dated 4 May 2022",
+      "doi_or_url": "https://iupac.org/what-we-do/periodic-table-of-elements/",
+      "relevant_locator": "Official 118-element periodic chart (4 May 2022 release)",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Current official element symbols, names, atomic numbers 1-118, and periodic table layout."
+    },
+    {
+      "key": "kramida_nist_asd_2024",
+      "author_or_institution": "A. Kramida, Yu. Ralchenko, J. Reader, and NIST ASD Team",
+      "title": "NIST Atomic Spectra Database (ver. 5.12)",
+      "publication_date_or_version": "Version 5.12 (November 2024)",
+      "doi_or_url": "https://doi.org/10.18434/T4W30F",
+      "relevant_locator": "Ionization Energies Form / Ground Levels database (Be, B, C, N, O, F, Ne, Na)",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Critically evaluated experimental atomic ionization energies establishing Period 2 anomalies (Be>B, N>O)."
+    },
+    {
+      "key": "lewis_1916",
+      "author_or_institution": "Gilbert N. Lewis",
+      "title": "The Atom and the Molecule",
+      "publication_date_or_version": "1916 (Vol. 38, No. 4)",
+      "doi_or_url": "https://doi.org/10.1021/ja02261a002",
+      "relevant_locator": "J. Am. Chem. Soc. 38(4), pp. 762-785",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Foundational electron-pair bond model, lone pairs, octet rule, and polar-to-nonpolar continuum."
+    },
+    {
+      "key": "mantina_2009",
+      "author_or_institution": "M. Mantina, A. C. Chamberlin, R. Valero, C. J. Cramer, D. G. Truhlar",
+      "title": "Consistent van der Waals Radii for the Whole Main Group",
+      "publication_date_or_version": "2009 (Vol. 113, No. 19)",
+      "doi_or_url": "https://doi.org/10.1021/jp8111556",
+      "relevant_locator": "J. Phys. Chem. A 113(19), pp. 5806-5812",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Consistent main-group van der Waals atomic radii operational definition and periodic trends."
+    },
+    {
+      "key": "marquardt_mole_2018",
+      "author_or_institution": "R. Marquardt, J. Meija, Z. Mester, M. Towns, R. Weir, R. Davis, J. Stohner (IUPAC)",
+      "title": "Definition of the mole (IUPAC Recommendation 2017)",
+      "publication_date_or_version": "2018 (Vol. 90, No. 1)",
+      "doi_or_url": "https://doi.org/10.1515/pac-2017-0106",
+      "relevant_locator": "Pure Appl. Chem. 90(1), pp. 175-180, Sec. 3-4",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "IUPAC endorsement of fixed-N_A mole definition and decoupling of M_u from exact 1 g/mol."
+    },
+    {
+      "key": "mohr_codata_2025",
+      "author_or_institution": "Peter J. Mohr, David B. Newell, Barry N. Taylor, Eite Tiesinga (NIST / CODATA)",
+      "title": "CODATA recommended values of the fundamental physical constants: 2022",
+      "publication_date_or_version": "2022 adjustment, published 2025 (NIST SP 961 May 2024)",
+      "doi_or_url": "https://doi.org/10.1063/5.0279860",
+      "relevant_locator": "J. Phys. Chem. Ref. Data 54, 033105; NIST SP 961 & allascii.txt",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Recommended values and uncertainties of m_p, m_n, m_e, m_u, M_u, M(12C), R_inf, a_0, e, c, N_A."
+    },
+    {
+      "key": "openstax_chem2e_2019",
+      "author_or_institution": "Paul Flowers, Klaus Theopold, Richard Langley, William R. Robinson (OpenStax, Rice University)",
+      "title": "Chemistry 2e",
+      "publication_date_or_version": "2nd Edition (Feb 14, 2019), Print ISBN 978-1-947172-62-3",
+      "doi_or_url": "https://openstax.org/details/books/chemistry-2e",
+      "relevant_locator": "Chapters 2, 3, 4, 6, 7, 10 (Sec. 10.1), 11 (Sec. 11.1, 11.4)",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Introductory general-chemistry curricular scope and pedagogical sequence alignment (no text/figures reproduced)."
+    },
+    {
+      "key": "pauli_1925",
+      "author_or_institution": "Wolfgang Pauli",
+      "title": "Uber den Zusammenhang des Abschlusses der Elektronengruppen im Atom mit der Komplexstruktur der Spektren",
+      "publication_date_or_version": "1925 (Vol. 31, No. 1)",
+      "doi_or_url": "https://doi.org/10.1007/BF02980631",
+      "relevant_locator": "Z. Phys. 31(1), pp. 765-783",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Pauli exclusion principle and closed-shell capacity 2n^2."
+    },
+    {
+      "key": "pauling_1932",
+      "author_or_institution": "Linus Pauling",
+      "title": "The Nature of the Chemical Bond. IV. The Energy of Single Bonds and the Relative Electronegativity of Atoms",
+      "publication_date_or_version": "1932 (Vol. 54, No. 9)",
+      "doi_or_url": "https://doi.org/10.1021/ja01348a011",
+      "relevant_locator": "J. Am. Chem. Soc. 54(9), pp. 3570-3582",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Pauling electronegativity scale, bond polarity, and partial ionic character of covalent bonds."
+    },
+    {
+      "key": "prohaska_ciaaw_2022",
+      "author_or_institution": "Thomas Prohaska, Johanna Irrgeher, Jacqueline Benefield, et al. (IUPAC CIAAW)",
+      "title": "Standard atomic weights of the elements 2021 (IUPAC Technical Report)",
+      "publication_date_or_version": "2022 (Vol. 94, No. 5)",
+      "doi_or_url": "https://doi.org/10.1515/pac-2019-0603",
+      "relevant_locator": "Pure Appl. Chem. 94(5), pp. 573-600, Eqs. (1)-(2)",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Formal distinction between A_r(E, P) and A_r^0(E), weighted-average formula, and uncertainty/interval reporting."
+    },
+    {
+      "key": "rutherford_1911",
+      "author_or_institution": "Ernest Rutherford",
+      "title": "LXXIX. The scattering of alpha and beta particles by matter and the structure of the atom",
+      "publication_date_or_version": "1911 (Series 6, Vol. 21, No. 125)",
+      "doi_or_url": "https://doi.org/10.1080/14786440508637080",
+      "relevant_locator": "Phil. Mag. 21(125), pp. 669-688",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Discovery of the compact atomic nucleus via large-angle alpha scattering and failure of Thomson's model."
+    },
+    {
+      "key": "schrodinger_1926",
+      "author_or_institution": "Erwin Schrodinger",
+      "title": "Quantisierung als Eigenwertproblem (Erste Mitteilung)",
+      "publication_date_or_version": "1926 (Vol. 384 / 4. Folge 79)",
+      "doi_or_url": "https://doi.org/10.1002/andp.19263840404",
+      "relevant_locator": "Ann. Phys. 384, pp. 361-376",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Wave-mechanical eigenvalue formulation of atomic orbitals superseding classical trajectories."
+    },
+    {
+      "key": "schwarz_2010",
+      "author_or_institution": "W. H. Eugen Schwarz",
+      "title": "The Full Story of the Electron Configurations of the Transition Elements",
+      "publication_date_or_version": "2010 (Vol. 87, No. 4)",
+      "doi_or_url": "https://doi.org/10.1021/ed8001286",
+      "relevant_locator": "J. Chem. Educ. 87(4), pp. 444-448, Eqs. (2)-(8)",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Physical origin of d-orbital collapse, transition-metal ground-state exceptions, and ns-first cation ionization."
+    },
+    {
+      "key": "shannon_1976",
+      "author_or_institution": "R. D. Shannon",
+      "title": "Revised effective ionic radii and systematic studies of interatomic distances in halides and chalcogenides",
+      "publication_date_or_version": "1976 (Vol. 32, No. 5)",
+      "doi_or_url": "https://doi.org/10.1107/S0567739476001551",
+      "relevant_locator": "Acta Crystallogr. A 32(5), pp. 751-767",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Coordination- and oxidation-state-dependent effective ionic radii and cation/anion size trends."
+    },
+    {
+      "key": "slater_1930",
+      "author_or_institution": "John C. Slater",
+      "title": "Atomic Shielding Constants",
+      "publication_date_or_version": "1930 (Vol. 36, No. 1)",
+      "doi_or_url": "https://doi.org/10.1103/PhysRev.36.57",
+      "relevant_locator": "Phys. Rev. 36(1), pp. 57-64",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Semi-empirical atomic shielding rules for estimating effective nuclear charge Z_eff = Z - sigma."
+    },
+    {
+      "key": "thorne_2010",
+      "author_or_institution": "Lawrence R. Thorne",
+      "title": "An Innovative Approach to Balancing Chemical-Reaction Equations: A Simplified Matrix-Inversion Technique for Determining the Matrix Null Space",
+      "publication_date_or_version": "2010 (Vol. 15)",
+      "doi_or_url": "https://doi.org/10.1333/s00897102277a",
+      "relevant_locator": "Chem. Educator 15, pp. 304-308 (arXiv:1110.4321)",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Linear-algebraic null-space method for balancing chemical equations and diagnosing underdetermined reactions."
+    },
+    {
+      "key": "wang_ame2020_2021",
+      "author_or_institution": "Meng Wang, W. J. Huang, F. G. Kondev, G. Audi, S. Naimi",
+      "title": "The AME 2020 atomic mass evaluation (II). Tables, graphs and references",
+      "publication_date_or_version": "2021 (Vol. 45, No. 3)",
+      "doi_or_url": "https://doi.org/10.1088/1674-1137/abddaf",
+      "relevant_locator": "Chin. Phys. C 45(3), 030003, Sec. 1 and Table I",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Evaluated nuclidic atomic masses in unified atomic mass units u and nuclear mass-defect context."
+    },
+    {
+      "key": "zhao_frenking_2019",
+      "author_or_institution": "Lili Zhao, Sudip Pan, Nicole Holzmann, Peter Schwerdtfeger, Gernot Frenking",
+      "title": "Chemical Bonding and Bonding Models of Main-Group Compounds",
+      "publication_date_or_version": "2019 (Vol. 119, No. 14)",
+      "doi_or_url": "https://doi.org/10.1021/acs.chemrev.8b00722",
+      "relevant_locator": "Chem. Rev. 119(14), pp. 8781-8845, Sec. 2-9",
+      "date_accessed": "2026-12-17",
+      "scientific_claim_supported": "Modern quantum-chemical evaluation of Lewis models, octet exceptions, dative bonds, and bonding-model limits."
+    }
+  ]
+}
