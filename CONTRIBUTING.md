@@ -1,6 +1,6 @@
 # Contributing to chemistry
 
-Founder has approved the staged draft-only Chemistry scope. Until Core compatibility and central activation are merged and the owner supplies Gemini research, only documentation preparation is allowed. See [science](https://github.com/AZWORXSCIENCE/science) for the central plan and review gates.
+Founder-approved draft-only scope under [Decision 0004](https://github.com/AZWORXSCIENCE/science/blob/6a3fed786834901d25ef646458331cd5377fcde4/decisions/0004-fundamental-sciences-draft-activation.md); merged Core pinned at [Core 1.1.0](https://github.com/AZWORXSCIENCE/core/tree/e4df870760fdefb39745a0663983d85fba404466). The owner supplied the six-concept Gemini research handoff. Only scoped integration of those concepts, structural/computational validation and safe bounded educational models are authorized. All records remain L0 / NOASSERTION. No new Deep Research, release, license grant or independent scientific certification. Material PRs require separate owner merge approval.
 
 Use a focused branch and PR. Include sources, checks performed, limitations and AI assistance. Follow the [shared contribution guide](https://github.com/AZWORXSCIENCE/science/blob/main/CONTRIBUTING.md). Do not submit sensitive information, unlicensed material or implementation work before activation. Merges require owner approval.
 

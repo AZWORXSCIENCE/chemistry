@@ -1,8 +1,8 @@
-# chemistry — staged draft activation
+# chemistry — draft-active repository
 
 Planned scope: Conceptual chemistry, properties and safe virtual models.
 
-Check the [canonical registry](https://github.com/AZWORXSCIENCE/science/blob/main/registry/repositories.json) and [shared instructions](https://github.com/AZWORXSCIENCE/science/blob/main/AGENTS.md) first. Founder approved Chemistry draft activation, conditional on merged central Decision 0003 and reviewed Core compatibility. Until those gates and owner-provided Gemini research handoff, limit work to documentation. Preserve Atlas branding. Do not begin Deep Research, create curriculum, add dependencies, datasets, workflows or deployments in this checkpoint. Safe virtual educational scope only.
+Check the [canonical registry](https://github.com/AZWORXSCIENCE/science/blob/main/registry/repositories.json) and [shared instructions](https://github.com/AZWORXSCIENCE/science/blob/main/AGENTS.md) first. Founder-approved draft-only scope under [Decision 0004](https://github.com/AZWORXSCIENCE/science/blob/6a3fed786834901d25ef646458331cd5377fcde4/decisions/0004-fundamental-sciences-draft-activation.md); merged Core pinned at [Core 1.1.0](https://github.com/AZWORXSCIENCE/core/tree/e4df870760fdefb39745a0663983d85fba404466). The owner supplied the six-concept Gemini research handoff. Only scoped integration of those concepts, structural/computational validation and safe bounded educational models are authorized. All records remain L0 / NOASSERTION. No new Deep Research, release, license grant or independent scientific certification. Material PRs require separate owner merge approval. Preserve Atlas branding and safe educational scope.
 
 Keep proposals in a scoped branch. Verify relative links, record checks and limitations, and request owner approval before merging or changing activation status. Never expose credentials or personal data.
 
