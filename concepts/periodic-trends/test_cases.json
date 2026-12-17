@@ -1,0 +1,131 @@
+{
+  "concept_id": "chemistry.fundamentals.periodic-trends",
+  "version": "0.1.0",
+  "execution_status": "unexecuted_in_repo_ci",
+  "notes": "Expected numerical values were independently calculated analytically from Slater (1930) rules and exact rational arithmetic for Allen (1989) configuration energy. Prototype code was checked in a sandbox; packaged CI tests have not been executed.",
+  "tolerances": {
+    "zeff_abs": 1e-10,
+    "allen_abs": 1e-12,
+    "justification": "Slater sums involve exact two-decimal multiples rounded to 10 digits; Allen division (44/3) incurs binary64 representation error ~1e-15, bounded safely by 1e-12."
+  },
+  "cases": [
+    {
+      "id": "pt-norm-01",
+      "category": "normal",
+      "function": "slater_zeff_outermost",
+      "inputs": { "atomic_number_z": 9 },
+      "independent_analytical_calculation": "sigma = 2(0.85) + 6(0.35) = 3.80; Z_eff = 9 - 3.80 = 5.20",
+      "expected": {
+        "atomic_number_z": 9,
+        "electron_count": 9,
+        "outermost_group": "2s2p",
+        "screening_constant_sigma": 3.8,
+        "effective_nuclear_charge_zeff": 5.2
+      }
+    },
+    {
+      "id": "pt-norm-02",
+      "category": "normal",
+      "function": "slater_zeff_outermost",
+      "inputs": { "atomic_number_z": 12, "electron_count": 10 },
+      "independent_analytical_calculation": "Isoelectronic N_e=10 (Mg2+): sigma = 2(0.85) + 7(0.35) = 4.15; Z_eff = 12 - 4.15 = 7.85",
+      "expected": {
+        "atomic_number_z": 12,
+        "electron_count": 10,
+        "outermost_group": "2s2p",
+        "screening_constant_sigma": 4.15,
+        "effective_nuclear_charge_zeff": 7.85
+      }
+    },
+    {
+      "id": "pt-norm-03",
+      "category": "normal",
+      "function": "slater_zeff_outermost",
+      "inputs": { "atomic_number_z": 26 },
+      "independent_analytical_calculation": "Fe (4s outermost): 1*(0.35) + 14*(0.85) + 10*(1.00) = 0.35 + 11.90 + 10.00 = 22.25; Z_eff = 26 - 22.25 = 3.75",
+      "expected": {
+        "atomic_number_z": 26,
+        "electron_count": 26,
+        "outermost_group": "4s4p",
+        "screening_constant_sigma": 22.25,
+        "effective_nuclear_charge_zeff": 3.75
+      }
+    },
+    {
+      "id": "pt-norm-04",
+      "category": "normal",
+      "function": "allen_electronegativity",
+      "inputs": { "n_s": 2, "eps_s_ev": 20.0, "n_p": 4, "eps_p_ev": 12.0, "scale_factor_ev_inv": 0.169 },
+      "independent_analytical_calculation": "CE = (40 + 48)/6 = 44/3 = 14.666666666666666 eV; chi = 0.169 * (44/3) = 2.478666666666667",
+      "expected": {
+        "configuration_energy_ev": 14.666666666666666,
+        "allen_electronegativity_pauling_scaled": 2.478666666666667
+      }
+    },
+    {
+      "id": "pt-norm-05",
+      "category": "normal",
+      "function": "periodic_position_iupac",
+      "inputs": { "atomic_number_z": 17 },
+      "independent_analytical_calculation": "Z=17 is Period 3, Group 17, p-block",
+      "expected": { "z": 17, "period": 3, "group": 17, "block": "p" }
+    },
+    {
+      "id": "pt-bound-01",
+      "category": "boundary",
+      "function": "slater_zeff_outermost",
+      "inputs": { "atomic_number_z": 1, "electron_count": 1 },
+      "independent_analytical_calculation": "Single 1s electron: sigma = 0.0, Z_eff = 1.0",
+      "expected": {
+        "atomic_number_z": 1,
+        "electron_count": 1,
+        "outermost_group": "1s",
+        "screening_constant_sigma": 0.0,
+        "effective_nuclear_charge_zeff": 1.0
+      }
+    },
+    {
+      "id": "pt-bound-02",
+      "category": "boundary",
+      "function": "slater_zeff_outermost",
+      "inputs": { "atomic_number_z": 2, "electron_count": 2 },
+      "independent_analytical_calculation": "1s special rule (0.30): sigma = 0.30, Z_eff = 1.70",
+      "expected": {
+        "atomic_number_z": 2,
+        "electron_count": 2,
+        "outermost_group": "1s",
+        "screening_constant_sigma": 0.3,
+        "effective_nuclear_charge_zeff": 1.7
+      }
+    },
+    {
+      "id": "pt-bound-03",
+      "category": "boundary",
+      "function": "periodic_position_iupac",
+      "inputs": { "atomic_number_z": 118 },
+      "independent_analytical_calculation": "Maximum recognized Z=118: Period 7, Group 18, p-block",
+      "expected": { "z": 118, "period": 7, "group": 18, "block": "p" }
+    },
+    {
+      "id": "pt-inv-01",
+      "category": "invalid",
+      "function": "slater_zeff_outermost",
+      "inputs": { "atomic_number_z": 37 },
+      "expected_exception": "ValueError"
+    },
+    {
+      "id": "pt-inv-02",
+      "category": "invalid",
+      "function": "periodic_position_iupac",
+      "inputs": { "atomic_number_z": 119 },
+      "expected_exception": "ValueError"
+    },
+    {
+      "id": "pt-inv-03",
+      "category": "invalid",
+      "function": "allen_electronegativity",
+      "inputs": { "n_s": 0, "eps_s_ev": 0.0, "n_p": 0, "eps_p_ev": 0.0 },
+      "expected_exception": "ValueError"
+    }
+  ]
+}

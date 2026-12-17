@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.1.0",
+  "id": "chemistry.fundamentals.atomic-structure",
+  "title": "Atomic Structure",
+  "domain": "chemistry",
+  "level": "beginner",
+  "version": "0.1.0",
+  "language": "en",
+  "license": "NOASSERTION",
+  "prerequisites": [
+    "physics.measurement.si-units"
+  ],
+  "learning_objectives": [
+    "Identify protons, neutrons, and electrons, their electric charges, and their CODATA 2022 masses.",
+    "Relate atomic number (Z), mass number (A), neutron number (N), and ionic charge number (q) to classify neutral atoms, isotopes, nuclides, cations, and anions.",
+    "Compute relative atomic mass from isotopic relative atomic masses and fractional abundances following CIAAW conventions.",
+    "Write introductory ground-state electron configurations using s, p, d, and f orbital rules (Aufbau principle, Pauli exclusion principle, and Hund's rule) while recognizing transition-metal exceptions.",
+    "Explain the physical limitations of classical and semi-classical atomic models (Dalton, Thomson, Rutherford, and Bohr) compared to quantum-mechanical orbital descriptions."
+  ],
+  "assumptions": [
+    "Atoms and nuclides are treated in their electronic and nuclear ground states unless explicitly stated otherwise.",
+    "Subatomic particle counts are non-negative integers in non-relativistic chemical regimes without nuclear transmutation.",
+    "Relative atomic mass calculations apply to specified isotopic mixtures with fractional abundances summing to unity.",
+    "The Bohr hydrogenic energy formula applies strictly to isolated one-electron systems with an infinitely massive point nucleus."
+  ],
+  "equations": [
+    {
+      "latex": "A = Z + N",
+      "symbols": [
+        {
+          "symbol": "A",
+          "meaning": "mass number (nucleon number)",
+          "unit": "1"
+        },
+        {
+          "symbol": "Z",
+          "meaning": "atomic number (proton number)",
+          "unit": "1"
+        },
+        {
+          "symbol": "N",
+          "meaning": "neutron number",
+          "unit": "1"
+        }
+      ]
+    },
+    {
+      "latex": "Q = (Z - N_e)e = q e",
+      "symbols": [
+        {
+          "symbol": "Q",
+          "meaning": "net electric charge of an atom or monatomic ion",
+          "unit": "C"
+        },
+        {
+          "symbol": "Z",
+          "meaning": "atomic number (number of protons)",
+          "unit": "1"
+        },
+        {
+          "symbol": "N_e",
+          "meaning": "number of electrons",
+          "unit": "1"
+        },
+        {
+          "symbol": "q",
+          "meaning": "ionic charge number",
+          "unit": "1"
+        },
+        {
+          "symbol": "e",
+          "meaning": "elementary charge",
+          "unit": "C"
+        }
+      ]
+    },
+    {
+      "latex": "A_{\\mathrm{r}}(E, P) = \\sum_{i} x({}^{i}E, P)\\, A_{\\mathrm{r}}({}^{i}E)",
+      "symbols": [
+        {
+          "symbol": "A_{\\mathrm{r}}(E, P)",
+          "meaning": "relative atomic mass (atomic weight) of element E in sample P",
+          "unit": "1"
+        },
+        {
+          "symbol": "x({}^{i}E, P)",
+          "meaning": "isotopic amount fraction of isotope i of element E in sample P",
+          "unit": "1"
+        },
+        {
+          "symbol": "A_{\\mathrm{r}}({}^{i}E)",
+          "meaning": "relative atomic mass of unbound neutral nuclide i of element E",
+          "unit": "1"
+        }
+      ]
+    },
+    {
+      "latex": "E_n = -\\frac{Z^2 R_{\\infty} h c}{n^2}",
+      "symbols": [
+        {
+          "symbol": "E_n",
+          "meaning": "Bohr energy level of a one-electron atom or ion",
+          "unit": "J"
+        },
+        {
+          "symbol": "Z",
+          "meaning": "nuclear charge number",
+          "unit": "1"
+        },
+        {
+          "symbol": "R_{\\infty}",
+          "meaning": "Rydberg constant",
+          "unit": "m^-1"
+        },
+        {
+          "symbol": "h",
+          "meaning": "Planck constant",
+          "unit": "J s"
+        },
+        {
+          "symbol": "c",
+          "meaning": "speed of light in vacuum",
+          "unit": "m s^-1"
+        },
+        {
+          "symbol": "n",
+          "meaning": "principal quantum number (positive integer)",
+          "unit": "1"
+        }
+      ]
+    }
+  ],
+  "references": [
+    "iupac_goldbook_2025",
+    "prohaska_ciaaw_2022",
+    "ciaaw_table_2024",
+    "mohr_codata_2025",
+    "wang_ame2020_2021",
+    "rutherford_1911",
+    "bohr_1913",
+    "pauli_1925",
+    "schrodinger_1926",
+    "schwarz_2010",
+    "openstax_chem2e_2019"
+  ],
+  "validation": {
+    "level": "L0",
+    "limitations": [
+      "Preliminary L0 scientific research draft; independent human scientific review is deferred.",
+      "Formal rights and licensing audit is deferred; license remains NOASSERTION.",
+      "Validated locally with Python jsonschema Draft202012Validator against verbatim candidate Core Schema 1.1.0; repository-level AZWORXSCIENCE/core validator.py CI execution has not been performed.",
+      "Idealized Madelung (n+l) filling in examples.py does not model experimental transition-metal or f-block ground-state anomalies."
+    ]
+  },
+  "evidence": [
+    "evidence.md"
+  ]
+}

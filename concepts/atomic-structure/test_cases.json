@@ -1,0 +1,159 @@
+{
+  "concept_id": "chemistry.fundamentals.atomic-structure",
+  "version": "0.1.0",
+  "execution_status": "unexecuted_in_repo_ci",
+  "notes": "Expected values were independently computed via exact rational (Fraction) and 50-digit Decimal arithmetic. Prototype logic was verified in a research sandbox, but formal repository test-runner execution against this packaged JSON file has not been executed.",
+  "tolerances": {
+    "relative_atomic_mass_abs": 1e-12,
+    "energy_ev_rel": 1e-12,
+    "charge_c_rel": 1e-12,
+    "justification": "IEEE 754 binary64 arithmetic introduces rounding error at ~2.22e-16 per operation; 1e-12 provides a 3-4 order-of-magnitude guard band while remaining far tighter than physical measurement uncertainties."
+  },
+  "cases": [
+    {
+      "id": "as-norm-01",
+      "category": "normal",
+      "function": "relative_atomic_mass",
+      "inputs": {
+        "isotopic_masses_u": [19.992, 21.991],
+        "fractional_abundances": [0.75, 0.25]
+      },
+      "independent_analytical_calculation": "(19992/1000)*(3/4) + (21991/1000)*(1/4) = 81967/4000 = 20.49175",
+      "expected": 20.49175
+    },
+    {
+      "id": "as-norm-02",
+      "category": "normal",
+      "function": "relative_atomic_mass",
+      "inputs": {
+        "isotopic_masses_u": [27.977, 28.976, 29.974],
+        "fractional_abundances": [0.922, 0.047, 0.031]
+      },
+      "independent_analytical_calculation": "1404293/50000 = 28.08586",
+      "expected": 28.08586
+    },
+    {
+      "id": "as-norm-03",
+      "category": "normal",
+      "function": "subatomic_counts",
+      "inputs": {
+        "atomic_number_z": 8,
+        "mass_number_a": 18,
+        "charge_e": -2
+      },
+      "independent_analytical_calculation": "p=8, n=18-8=10, e=8-(-2)=10, Q=-2*1.602176634e-19 = -3.204353268e-19 C",
+      "expected": {
+        "protons": 8,
+        "neutrons": 10,
+        "electrons": 10,
+        "charge_e": -2,
+        "net_charge_c": -3.204353268e-19,
+        "species_type": "anion"
+      }
+    },
+    {
+      "id": "as-norm-04",
+      "category": "normal",
+      "function": "aufbau_electron_configuration",
+      "inputs": {
+        "electron_count": 17
+      },
+      "independent_analytical_calculation": "1s2 (2) + 2s2 (4) + 2p6 (10) + 3s2 (12) + 3p5 (17)",
+      "expected": [["1s", 2], ["2s", 2], ["2p", 6], ["3s", 2], ["3p", 5]]
+    },
+    {
+      "id": "as-norm-05",
+      "category": "normal",
+      "function": "bohr_hydrogenic_energy_ev",
+      "inputs": {
+        "principal_quantum_number_n": 2,
+        "nuclear_charge_z": 2
+      },
+      "independent_analytical_calculation": "-(2^2 / 2^2) * (R_inf*h*c/e) = -1 * 13.605693122990514 eV",
+      "expected": -13.605693122990514
+    },
+    {
+      "id": "as-bound-01",
+      "category": "boundary",
+      "function": "subatomic_counts",
+      "inputs": {
+        "atomic_number_z": 1,
+        "mass_number_a": 1,
+        "charge_e": 1
+      },
+      "independent_analytical_calculation": "Bare proton (1H+): p=1, n=0, e=0, Q=+1.602176634e-19 C",
+      "expected": {
+        "protons": 1,
+        "neutrons": 0,
+        "electrons": 0,
+        "charge_e": 1,
+        "net_charge_c": 1.602176634e-19,
+        "species_type": "cation"
+      }
+    },
+    {
+      "id": "as-bound-02",
+      "category": "boundary",
+      "function": "relative_atomic_mass",
+      "inputs": {
+        "isotopic_masses_u": [18.998403162],
+        "fractional_abundances": [1.0]
+      },
+      "independent_analytical_calculation": "Monoisotopic single-nuclide limit: 1.0 * 18.998403162 = 18.998403162",
+      "expected": 18.998403162
+    },
+    {
+      "id": "as-inv-01",
+      "category": "invalid",
+      "function": "subatomic_counts",
+      "inputs": {
+        "atomic_number_z": 0,
+        "mass_number_a": 1,
+        "charge_e": 0
+      },
+      "expected_exception": "ValueError"
+    },
+    {
+      "id": "as-inv-02",
+      "category": "invalid",
+      "function": "subatomic_counts",
+      "inputs": {
+        "atomic_number_z": 6,
+        "mass_number_a": 5,
+        "charge_e": 0
+      },
+      "expected_exception": "ValueError"
+    },
+    {
+      "id": "as-inv-03",
+      "category": "invalid",
+      "function": "subatomic_counts",
+      "inputs": {
+        "atomic_number_z": true,
+        "mass_number_a": 2,
+        "charge_e": 0
+      },
+      "expected_exception": "TypeError"
+    },
+    {
+      "id": "as-inv-04",
+      "category": "invalid",
+      "function": "relative_atomic_mass",
+      "inputs": {
+        "isotopic_masses_u": [10.0, 11.0],
+        "fractional_abundances": [0.6, 0.5]
+      },
+      "expected_exception": "ValueError"
+    },
+    {
+      "id": "as-inv-05",
+      "category": "invalid",
+      "function": "bohr_hydrogenic_energy_ev",
+      "inputs": {
+        "principal_quantum_number_n": 0,
+        "nuclear_charge_z": 1
+      },
+      "expected_exception": "ValueError"
+    }
+  ]
+}

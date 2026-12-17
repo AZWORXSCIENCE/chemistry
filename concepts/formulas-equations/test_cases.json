@@ -1,0 +1,116 @@
+{
+  "concept_id": "chemistry.fundamentals.formulas-equations",
+  "version": "0.1.0",
+  "execution_status": "unexecuted_in_repo_ci",
+  "notes": "Expected integer stoichiometric coefficients and empirical/molecular subscripts were solved independently by hand using exact rational linear algebra. Prototype code was verified in a research sandbox; repository CI execution has not been performed.",
+  "tolerances": {
+    "integer_coefficients_abs": 0,
+    "empirical_molar_mass_abs": 1e-12,
+    "justification": "Gauss-Jordan elimination uses exact Python Fraction arithmetic, producing exact integers with zero rounding error; empirical molar mass uses standard float sums."
+  },
+  "cases": [
+    {
+      "id": "fe-norm-01",
+      "category": "normal",
+      "function": "empirical_and_molecular_formula",
+      "inputs": {
+        "mass_fractions": { "A": 0.5, "B": 0.5 },
+        "molar_masses_g_per_mol": { "A": 40.0, "B": 20.0 },
+        "molecular_molar_mass_g_per_mol": 160.0
+      },
+      "independent_analytical_calculation": "nA=50/40=1.25, nB=50/20=2.50 -> AB2 (M_emp=80); k=160/80=2 -> A2B4",
+      "expected": {
+        "empirical_subscripts": { "A": 1, "B": 2 },
+        "empirical_molar_mass_g_per_mol": 80.0,
+        "multiplier_k": 2,
+        "molecular_subscripts": { "A": 2, "B": 4 }
+      }
+    },
+    {
+      "id": "fe-norm-02",
+      "category": "normal",
+      "function": "balance_symbolic_equation",
+      "inputs": {
+        "reactants": [{ "A": 2, "B": 3 }, { "C": 1 }],
+        "products": [{ "A": 1 }, { "C": 1, "B": 2 }]
+      },
+      "independent_analytical_calculation": "2 A2B3 + 3 C -> 4 A + 3 CB2; atoms A:4, B:6, C:3",
+      "expected": {
+        "reactant_coefficients": [2, 3],
+        "product_coefficients": [4, 3],
+        "conserved_atom_counts": { "A": 4, "B": 6, "C": 3 }
+      }
+    },
+    {
+      "id": "fe-norm-03",
+      "category": "normal",
+      "function": "balance_symbolic_equation",
+      "inputs": {
+        "reactants": [{ "P": 3, "Q": 8 }, { "R": 2 }],
+        "products": [{ "P": 1, "R": 2 }, { "Q": 2, "R": 1 }]
+      },
+      "independent_analytical_calculation": "1 P3Q8 + 5 R2 -> 3 PR2 + 4 Q2R; atoms P:3, Q:8, R:10",
+      "expected": {
+        "reactant_coefficients": [1, 5],
+        "product_coefficients": [3, 4],
+        "conserved_atom_counts": { "P": 3, "Q": 8, "R": 10 }
+      }
+    },
+    {
+      "id": "fe-bound-01",
+      "category": "boundary",
+      "function": "balance_symbolic_equation",
+      "inputs": {
+        "reactants": [{ "X": 2 }, { "Y": 2 }],
+        "products": [{ "X": 1, "Y": 3 }]
+      },
+      "independent_analytical_calculation": "Minimal synthesis pattern: 1 X2 + 3 Y2 -> 2 XY3; atoms X:2, Y:6",
+      "expected": {
+        "reactant_coefficients": [1, 3],
+        "product_coefficients": [2],
+        "conserved_atom_counts": { "X": 2, "Y": 6 }
+      }
+    },
+    {
+      "id": "fe-inv-01",
+      "category": "invalid",
+      "function": "empirical_and_molecular_formula",
+      "inputs": {
+        "mass_fractions": { "X": 0.5, "Y": 0.6 },
+        "molar_masses_g_per_mol": { "X": 20.0, "Y": 30.0 }
+      },
+      "expected_exception": "ValueError"
+    },
+    {
+      "id": "fe-inv-02",
+      "category": "invalid",
+      "function": "empirical_and_molecular_formula",
+      "inputs": {
+        "mass_fractions": { "X": 0.4, "Y": 0.6 },
+        "molar_masses_g_per_mol": { "X": 20.0, "Y": 30.0 },
+        "molecular_molar_mass_g_per_mol": 125.0
+      },
+      "expected_exception": "ValueError"
+    },
+    {
+      "id": "fe-inv-03",
+      "category": "invalid",
+      "function": "balance_symbolic_equation",
+      "inputs": {
+        "reactants": [{ "X": 2 }],
+        "products": [{ "Y": 2 }]
+      },
+      "expected_exception": "ValueError"
+    },
+    {
+      "id": "fe-inv-04",
+      "category": "invalid",
+      "function": "balance_symbolic_equation",
+      "inputs": {
+        "reactants": [{ "A": 1 }, { "B": 1 }, { "A": 1, "B": 1 }],
+        "products": [{ "A": 1, "B": 2 }, { "A": 2, "B": 1 }]
+      },
+      "expected_exception": "ValueError"
+    }
+  ]
+}

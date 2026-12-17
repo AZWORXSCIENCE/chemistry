@@ -1,0 +1,157 @@
+{
+  "schema_version": "1.1.0",
+  "id": "chemistry.quantitative.solution-concentration",
+  "title": "Solution Concentration",
+  "domain": "chemistry",
+  "level": "beginner",
+  "version": "0.1.0",
+  "language": "en",
+  "license": "NOASSERTION",
+  "prerequisites": [
+    "chemistry.quantitative.stoichiometry",
+    "math.functions.linear-functions"
+  ],
+  "learning_objectives": [
+    "Define solute, solvent, and homogeneous solution according to IUPAC terminology.",
+    "Define and compute molar concentration (amount concentration, c_B), molality (b_B), mass fraction (w_B), and mole fraction (amount fraction, x_B) in coherent SI and standard laboratory units.",
+    "Derive exact algebraic interconversion equations connecting c_B, b_B, w_B, and x_B for a binary solution using solution density and component molar masses.",
+    "Analyze temperature dependence of volume-based versus mass-based concentration measures and evaluate limitations such as non-ideal volume of mixing and solute dissociation."
+  ],
+  "assumptions": [
+    "The system is a homogeneous single-phase binary mixture consisting of one non-reacting, non-dissociating solute (B) dissolved in one solvent (A).",
+    "Total solution mass is strictly additive (m_total = m_A + m_B), whereas total solution volume is determined from measured or specified solution density (V = m_total / rho) without assuming ideal volume additivity.",
+    "Conversions involving molar concentration (c_B) apply at the fixed temperature and pressure at which solution density (rho) is specified.",
+    "All worked and computational examples are strictly hypothetical mathematical models and contain no real-world solution preparation procedures."
+  ],
+  "equations": [
+    {
+      "latex": "c_B = \\frac{n_B}{V}",
+      "symbols": [
+        {
+          "symbol": "c_B",
+          "meaning": "amount concentration (molar concentration / molarity) of solute B",
+          "unit": "mol m^-3"
+        },
+        {
+          "symbol": "n_B",
+          "meaning": "amount of substance of solute B",
+          "unit": "mol"
+        },
+        {
+          "symbol": "V",
+          "meaning": "total volume of the solution",
+          "unit": "m^3"
+        }
+      ]
+    },
+    {
+      "latex": "b_B = \\frac{n_B}{m_A}",
+      "symbols": [
+        {
+          "symbol": "b_B",
+          "meaning": "molality of solute B",
+          "unit": "mol kg^-1"
+        },
+        {
+          "symbol": "n_B",
+          "meaning": "amount of substance of solute B",
+          "unit": "mol"
+        },
+        {
+          "symbol": "m_A",
+          "meaning": "mass of solvent A",
+          "unit": "kg"
+        }
+      ]
+    },
+    {
+      "latex": "w_B = \\frac{m_B}{\\sum_i m_i}, \\quad x_B = \\frac{n_B}{\\sum_i n_i}",
+      "symbols": [
+        {
+          "symbol": "w_B",
+          "meaning": "mass fraction of component B",
+          "unit": "1"
+        },
+        {
+          "symbol": "m_B",
+          "meaning": "mass of component B",
+          "unit": "kg"
+        },
+        {
+          "symbol": "m_i",
+          "meaning": "mass of component i",
+          "unit": "kg"
+        },
+        {
+          "symbol": "x_B",
+          "meaning": "mole fraction (amount fraction) of component B",
+          "unit": "1"
+        },
+        {
+          "symbol": "n_B",
+          "meaning": "amount of substance of component B",
+          "unit": "mol"
+        },
+        {
+          "symbol": "n_i",
+          "meaning": "amount of substance of component i",
+          "unit": "mol"
+        }
+      ]
+    },
+    {
+      "latex": "b_B = \\frac{c_B}{\\rho - c_B M_B}, \\quad c_B = \\frac{\\rho\\,b_B}{1 + b_B M_B}, \\quad x_B = \\frac{b_B M_A}{1 + b_B M_A}",
+      "symbols": [
+        {
+          "symbol": "b_B",
+          "meaning": "molality of solute B",
+          "unit": "mol kg^-1"
+        },
+        {
+          "symbol": "c_B",
+          "meaning": "amount concentration of solute B",
+          "unit": "mol m^-3"
+        },
+        {
+          "symbol": "\\rho",
+          "meaning": "mass density of the solution",
+          "unit": "kg m^-3"
+        },
+        {
+          "symbol": "M_B",
+          "meaning": "molar mass of solute B",
+          "unit": "kg mol^-1"
+        },
+        {
+          "symbol": "M_A",
+          "meaning": "molar mass of solvent A",
+          "unit": "kg mol^-1"
+        },
+        {
+          "symbol": "x_B",
+          "meaning": "mole fraction of solute B in a binary solution",
+          "unit": "1"
+        }
+      ]
+    }
+  ],
+  "references": [
+    "iupac_goldbook_2025",
+    "brett_greenbook_2023",
+    "cohen_greenbook_2007",
+    "bipm_si_brochure_2019",
+    "openstax_chem2e_2019"
+  ],
+  "validation": {
+    "level": "L0",
+    "limitations": [
+      "Preliminary L0 scientific research draft; independent human scientific review is deferred.",
+      "Formal rights and licensing audit is deferred; license remains NOASSERTION.",
+      "Validated locally with Python jsonschema Draft202012Validator against verbatim candidate Core Schema 1.1.0; repository-level AZWORXSCIENCE/core validator.py CI execution has not been performed.",
+      "Binary interconversion equations assume non-dissociating, non-reacting single-solute systems and require known solution density rho at a specified temperature for molarity conversions."
+    ]
+  },
+  "evidence": [
+    "evidence.md"
+  ]
+}

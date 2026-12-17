@@ -1,0 +1,149 @@
+{
+  "schema_version": "1.1.0",
+  "id": "chemistry.fundamentals.periodic-trends",
+  "title": "Periodic Table and Trends",
+  "domain": "chemistry",
+  "level": "beginner",
+  "version": "0.1.0",
+  "language": "en",
+  "license": "NOASSERTION",
+  "prerequisites": [
+    "chemistry.fundamentals.atomic-structure"
+  ],
+  "learning_objectives": [
+    "Describe the IUPAC organization of the periodic table into groups 1-18, periods 1-7, and s-, p-, d-, and f-blocks.",
+    "Distinguish operational definitions of atomic radius (covalent, metallic, and van der Waals) and explain trends in ionic radii and isoelectronic series.",
+    "Explain periodic trends in electronegativity, first and successive ionization energies, and electron affinity using effective nuclear charge (Z_eff), shielding, and principal shell structure.",
+    "Account physically for major exceptions to periodic trends, including the Be/B and N/O first ionization energy drops, the F vs. Cl electron affinity reversal, and d-/f-block contractions."
+  ],
+  "assumptions": [
+    "Periodic trends refer to isolated ground-state gas-phase atoms (for ionization energy and electron affinity) or specified bonding/crystallographic environments (for covalent, ionic, and van der Waals radii).",
+    "Slater's rules provide a semi-empirical one-electron approximation for effective nuclear charge Z_eff that neglects subshell energy splitting between ns and np orbitals and electron pairing/exchange energy.",
+    "Electronegativity is a scale-dependent chemical concept (e.g., Pauling thermochemical scale, Allen spectroscopic scale) rather than a single directly measured physical observable."
+  ],
+  "equations": [
+    {
+      "latex": "Z_{\\mathrm{eff}} = Z - \\sigma",
+      "symbols": [
+        {
+          "symbol": "Z_{\\mathrm{eff}}",
+          "meaning": "effective nuclear charge experienced by a valence electron",
+          "unit": "1"
+        },
+        {
+          "symbol": "Z",
+          "meaning": "atomic number (nuclear charge number)",
+          "unit": "1"
+        },
+        {
+          "symbol": "\\sigma",
+          "meaning": "electronic shielding (screening) constant",
+          "unit": "1"
+        }
+      ]
+    },
+    {
+      "latex": "I_1 = E(\\mathrm{X}^+(g)) - E(\\mathrm{X}(g))",
+      "symbols": [
+        {
+          "symbol": "I_1",
+          "meaning": "first ionization energy of isolated gaseous atom X",
+          "unit": "kJ mol^-1"
+        },
+        {
+          "symbol": "E(\\mathrm{X}^+(g))",
+          "meaning": "ground-state energy of singly charged gaseous cation",
+          "unit": "kJ mol^-1"
+        },
+        {
+          "symbol": "E(\\mathrm{X}(g))",
+          "meaning": "ground-state energy of neutral gaseous atom",
+          "unit": "kJ mol^-1"
+        }
+      ]
+    },
+    {
+      "latex": "E_{\\mathrm{ea}} = E(\\mathrm{X}(g)) - E(\\mathrm{X}^-(g))",
+      "symbols": [
+        {
+          "symbol": "E_{\\mathrm{ea}}",
+          "meaning": "electron affinity (IUPAC positive-when-bound convention)",
+          "unit": "kJ mol^-1"
+        },
+        {
+          "symbol": "E(\\mathrm{X}(g))",
+          "meaning": "ground-state energy of neutral gaseous atom",
+          "unit": "kJ mol^-1"
+        },
+        {
+          "symbol": "E(\\mathrm{X}^-(g))",
+          "meaning": "ground-state energy of gaseous monoanion",
+          "unit": "kJ mol^-1"
+        }
+      ]
+    },
+    {
+      "latex": "\\chi_{\\mathrm{spec}} = k \\frac{n_s \\varepsilon_s + n_p \\varepsilon_p}{n_s + n_p}",
+      "symbols": [
+        {
+          "symbol": "\\chi_{\\mathrm{spec}}",
+          "meaning": "Allen spectroscopic electronegativity scaled to Pauling units",
+          "unit": "1"
+        },
+        {
+          "symbol": "k",
+          "meaning": "empirical scale factor converting eV to Pauling-comparable units",
+          "unit": "eV^-1"
+        },
+        {
+          "symbol": "n_s",
+          "meaning": "number of valence s electrons",
+          "unit": "1"
+        },
+        {
+          "symbol": "n_p",
+          "meaning": "number of valence p electrons",
+          "unit": "1"
+        },
+        {
+          "symbol": "\\varepsilon_s",
+          "meaning": "multiplet-averaged one-electron ionization energy of valence s electrons",
+          "unit": "eV"
+        },
+        {
+          "symbol": "\\varepsilon_p",
+          "meaning": "multiplet-averaged one-electron ionization energy of valence p electrons",
+          "unit": "eV"
+        }
+      ]
+    }
+  ],
+  "references": [
+    "fluck_1988",
+    "iupac_ptable_2022",
+    "iupac_goldbook_2025",
+    "slater_1930",
+    "clementi_raimondi_1963",
+    "cordero_2008",
+    "shannon_1976",
+    "mantina_2009",
+    "pauling_1932",
+    "allen_1989",
+    "kramida_nist_asd_2024",
+    "andersen_1999",
+    "schwarz_2010",
+    "openstax_chem2e_2019"
+  ],
+  "validation": {
+    "level": "L0",
+    "limitations": [
+      "Preliminary L0 scientific research draft; independent human scientific review is deferred.",
+      "Formal rights and licensing audit is deferred; license remains NOASSERTION.",
+      "Validated locally with Python jsonschema Draft202012Validator against verbatim candidate Core Schema 1.1.0; repository-level AZWORXSCIENCE/core validator.py CI execution has not been performed.",
+      "Slater's screening model in examples.py is bounded to Z <= 36 and does not capture subshell exchange or electron-pairing anomalies."
+    ]
+  },
+  "evidence": [
+    "evidence.md"
+  ]
+}
